@@ -174,7 +174,7 @@ footer .wrap { padding-block: 32px; display: flex; justify-content: space-betwee
 .vsh nav a:hover,.vsh nav a[aria-current]{text-decoration:underline;text-decoration-color:#FF6F91;text-decoration-thickness:3px;text-underline-offset:6px}
 @media(max-width:560px){.vsh div{flex-wrap:nowrap;gap:14px}.vsh nav{gap:0 14px;font-size:14px}.vsh nav a{min-height:34px}}
 </style>
-<header class="vsh"><div><a href="/" aria-label="Volleyball Sherpa home"><img src="/badge.png" width="72" height="72" alt="Volleyball Sherpa"></a><nav aria-label="Main"><a href="/power-league/">Power League</a><a href="/schedules/2027/">2027 schedules</a><a href="/#fees">Compare fees</a><a href="/#blog">Blog</a><a href="/#how">How we work</a></nav></div></header>
+<header class="vsh"><div><a href="/" aria-label="Volleyball Sherpa home"><img src="/badge.png" width="72" height="72" alt="Volleyball Sherpa"></a><nav aria-label="Main"><a href="/power-league/">Power League</a><a href="/schedules/2027/">2027 schedules</a><a href="/#fees">Compare fees</a><a href="/#guides">Guides</a><a href="/#how">How we work</a></nav></div></header>
 
 <main id="home">
   <section class="hero">
@@ -185,7 +185,7 @@ footer .wrap { padding-block: 32px; display: flex; justify-content: space-betwee
         <p class="lede">We're starting in Oregon. Club fees, tournaments, venues, gear and food, gathered in one place and checked. We carry the info. <em>You</em> make the call.</p>
         <div class="ctas">
           <a class="btn primary" href="#fees">Compare Oregon club fees</a>
-          <a class="btn" href="#blog">Read the blog</a>
+          <a class="btn" href="#guides">Read the guides</a>
         </div>
       </div>
       <aside class="fact" aria-label="Featured fact">
@@ -199,7 +199,7 @@ footer .wrap { padding-block: 32px; display: flex; justify-content: space-betwee
 
   <section class="band" id="cover">
     <div class="wrap">
-      <div class="sec-head"><h2>What we cover<span class="dot">.</span></h2><div class="label">Oregon girls club volleyball, 14s–18s</div></div>
+      <div class="sec-head"><h2>What we cover<span class="dot">.</span></h2><div class="label">Oregon girls club volleyball, 11s–18s</div></div>
       <div class="pillars">
         <div class="pillar"><span class="tag t-clubs">Clubs</span><h3>Fees and policies</h3><p>What dues include, deposits, refund rules and payment schedules, side by side.</p></div>
         <div class="pillar"><span class="tag t-tourney">Tournaments</span><h3>Events and venues</h3><p>Power leagues, qualifiers and nationals, plus what to know before you get to the gym.</p></div>
@@ -243,15 +243,16 @@ footer .wrap { padding-block: 32px; display: flex; justify-content: space-betwee
     </div>
   </section>
 
-  <section class="band" id="blog">
+  <section class="band" id="guides">
     <div class="wrap">
       <div class="sec-head">
-        <h2>From the blog<span class="dot">.</span></h2>
-        <div class="filters" role="group" aria-label="Filter posts">
+        <h2>Guides<span class="dot">.</span></h2>
+        <div class="filters" role="group" aria-label="Filter guides">
           <button type="button" id="f-all" data-f="all" aria-pressed="true">All</button>
           <button type="button" id="f-clubs" data-f="clubs" aria-pressed="false">Clubs</button>
           <button type="button" id="f-tourney" data-f="tourney" aria-pressed="false">Tournaments</button>
           <button type="button" id="f-gear" data-f="gear" aria-pressed="false">Gear</button>
+          <button type="button" id="f-recruit" data-f="recruit" aria-pressed="false">Recruiting</button>
         </div>
       </div>
       <div class="posts" id="posts"></div>
@@ -292,7 +293,7 @@ footer .wrap { padding-block: 32px; display: flex; justify-content: space-betwee
 
 <main id="article" class="article" hidden>
   <div class="wrap">
-    <a class="back" href="#blog">← All posts</a>
+    <a class="back" href="#guides">← All guides</a>
     <div id="article-body"></div>
   </div>
 </main>
@@ -306,6 +307,152 @@ footer .wrap { padding-block: 32px; display: flex; justify-content: space-betwee
 
 <script>
 const POSTS = [
+  { slug: 'new-to-club', cat: 'clubs', tag: 't-clubs', tagName: 'New to club', date: 'Dec 27, 2026', read: '4 min',
+    title: 'New to club? Start here',
+    dek: 'A first-year guide for families with a player on an 11s or 12s team: the season, the costs, the gym days and the words.',
+    body: `
+<p>Club volleyball is a paid, team-based way to train and compete outside school. In Oregon and southwest Washington it runs through CEVA, the Columbia Empire Volleyball Association, which is USA Volleyball's local region. Here's what a first season at 11s or 12s looks like.</p>
+<h2>Your 12s season on one page</h2>
+<div class="table-box"><table>
+<thead><tr><th>Date (2027)</th><th>What</th></tr></thead>
+<tbody>
+<tr><td><b>Sat, Jan 9</b></td><td>Power League Qualifier</td></tr>
+<tr><td><b>Sat, Jan 23</b></td><td>Power League 1</td></tr>
+<tr><td><b>Sat, Feb 27</b></td><td>Power League 2</td></tr>
+<tr><td><b>Sun, Apr 18</b></td><td>Power League 3</td></tr>
+<tr><td><b>Sat–Sun, Apr 24–25</b></td><td>Regional Championships</td></tr>
+</tbody></table></div>
+<p>The number is an age cap, so 12s means 12 and under. Teams with 10s and 11s in their names play in the 12s qualifier too. Many teams add other tournaments, so your club's calendar is the one to follow. <a href="/power-league/#12s">Find your team's gym, court and pool →</a></p>
+<h2>What the qualifier decides</h2>
+<p>The first date sorts teams. After that, teams are placed in flights of eight and play the teams in their flight. Flight 1 is the top group. A higher or lower flight tells you who your team plays next, so a team may land somewhere different from where you expected.</p>
+<h2>What it costs</h2>
+<p>Each club sets its own fees, and CEVA doesn't publish a typical price. We haven't collected 11s and 12s fees yet. These costs are posted:</p>
+<ul>
+<li><b>USA Volleyball membership:</b> $70 for a girls' full season through CEVA, plus a card fee. A $20 tryout membership can be applied toward it.</li>
+<li><b>Club dues:</b> ask for an itemized list. Uniforms, warm-ups and extra tournaments are included at some clubs and extra at others.</li>
+<li><b>Everything around it:</b> gas, food, parking, entry at some venues, and hotels if the team travels.</li>
+</ul>
+<p>CEVA's Athlete Success Fund helps with club dues based on need. Awards run from $500 to $1,500 and go straight to the club. Applications for this season closed November 30, 2026. They opened October 1, so mark the fall if you may need it next year.</p>
+<h2>What you're agreeing to</h2>
+<p>Signing a CEVA Letter of Commitment is a full-season commitment. Clubs don't have to release a player who wants to switch. Read <a href="#deposit-checklist">3 things to check before you pay a club deposit</a> first.</p>
+<h2>What to buy first</h2>
+<p>CEVA's starter list is short: volleyball shoes, kneepads, a water bottle and a bag. Ask what dues include before you buy anything else. Our <a href="#bag-checklist">tournament bag checklist</a> covers game day.</p>
+<h2>What a tournament day looks like</h2>
+<ul>
+<li><b>Pool play:</b> at the January 9 qualifier, pools have four teams and matches run hourly from 8 a.m. to 1 p.m. Each team plays three, then one crossover match.</li>
+<li><b>Warm-up:</b> about 10 minutes per match. The two teams share the first part, then each gets four minutes on the court.</li>
+<li><b>Work team:</b> when your team isn't playing, it may help run another match by keeping score or calling lines. At 12s, each team also has to supply a referee and a certified scoring helper who is an adult or at least 15.</li>
+<li><b>Leaving early:</b> check before you go. Your player may still have a work assignment after the last match.</li>
+</ul>
+<p>Your club may ask players to finish online scoring training before the first event. CEVA leaves that deadline to clubs.</p>
+<h2>A rule that surprises people</h2>
+<p>At 12s, a player may take one step into the court to serve. It isn't a mistake. The rule doesn't cover jump serves. It covers every team at the qualifier. After that, Flights 1 and 2 serve from behind the line, and so do the top 16 teams at Regionals.</p>
+<h2>Playing time</h2>
+<p>Policies differ by club, so ask how yours works. CEVA's parent guide says athletes should talk to the coach directly about playing time. Coaches must copy a parent on messages to players.</p>
+<h2>Questions to ask your club</h2>
+<ul>
+<li>What do dues include, and what costs extra?</li>
+<li>Is there a payment plan, and what's the refund policy?</li>
+<li>Which tournaments are on the calendar, and do any need a hotel?</li>
+<li>Do practices run over school breaks?</li>
+<li>How is playing time decided at this age?</li>
+<li>Who are the coaches, and what training do they have?</li>
+</ul>
+<p>New words flying around? Here's <a href="#glossary">club volleyball, explained</a>.</p>
+<p class="source">As of Dec 27, 2026. Sources: CEVA <a href="https://cevaregion.org/power-league/" target="_blank" rel="noopener">Power League</a>, <a href="https://cevaregion.org/regionals/" target="_blank" rel="noopener">Regionals</a>, <a href="https://cevaregion.org/membership/" target="_blank" rel="noopener">membership</a>, <a href="https://cevaregion.org/casf/" target="_blank" rel="noopener">Athlete Success Fund</a> and <a href="https://cevaregion.org/refscore/" target="_blank" rel="noopener">referee and scoring</a> pages; CEVA <a href="https://cevaregion.org/wp-content/uploads/2026/08/FY27-Parent-Guide-to-Club-Volleyball-8-10-2026.pdf" target="_blank" rel="noopener">Parent Guide</a>, <a href="https://cevaregion.org/wp-content/uploads/2026/09/CEVA_Club_Volleyball_Quick_Guide_2026-27.pdf" target="_blank" rel="noopener">Quick Guide</a> and <a href="https://cevaregion.org/wp-content/uploads/2026/08/FY27-JGH-Draft-4-8-28-2026-Final.pdf" target="_blank" rel="noopener">2026–27 Junior Girls Handbook</a>. Dates and rules can change.</p>` },
+  { slug: 'ranking-platforms', cat: 'recruit', tag: 't-recruit', tagName: 'Recruiting', date: 'Dec 27, 2026', read: '4 min',
+    title: 'Player ranking platforms, explained',
+    dek: 'Six platforms rank or list high school players. Who runs each one, what it costs, how a player gets on, and what a ranking is not.',
+    body: `
+<p>Four sites publish player rankings: PrepDig, PrepVolleyball.com, VB Adrenaline and VBallRecruiter. Two national associations, the AVCA and the JVA, publish watch lists, which name players without putting them in order. We don't recommend any of them.</p>
+<p>Everything here comes from what each platform posts publicly, checked December 7, 2026. None of them has confirmed it.</p>
+<h2>What these platforms are not</h2>
+<ul>
+<li><b>Not official.</b> No governing body ranks individual high school volleyball players.</li>
+<li><b>Not a measure of most players.</b> About 502,000 girls played high school volleyball in 2024–25. A national ranking lists 150 to 200 players per class, so being unranked is the normal case.</li>
+<li><b>Not required for college.</b> About 4% of high school girls players go on to play in the NCAA, and most were never nationally ranked.</li>
+<li><b>Not tested in public.</b> We found no site that publishes how often its ratings match where players end up.</li>
+<li><b>Not a guarantee.</b> A subscription, a showcase or a profile doesn't promise a ranking.</li>
+</ul>
+<h2>Side by side</h2>
+<div class="table-box"><table style="min-width:680px">
+<thead><tr><th>Platform</th><th>Type</th><th>Cost to read</th><th>How a player gets on</th></tr></thead>
+<tbody>
+<tr><td><b>PrepDig</b></td><td>Numbered rankings, national and by state</td><td>Paid. Price shown only at checkout; last published at about $15 a month or $100 a year (2023)</td><td>Scouts at events, highlights sent to a scout, or a profile</td></tr>
+<tr><td><b>PrepVolleyball.com</b></td><td>Top 150 per class, plus stars</td><td>$109 for 1 year, up to $189 for 4 years</td><td>Free profile to be considered</td></tr>
+<tr><td><b>VB Adrenaline</b></td><td>Rating tiers and a Top 200</td><td>$9.99 a month or $105.99 a year; some free</td><td>Create or claim a profile</td></tr>
+<tr><td><b>VBallRecruiter</b></td><td>2 to 5 stars by class</td><td>Free</td><td>Free profile</td></tr>
+<tr><td><b>AVCA Watch Lists</b></td><td>Watch list, not ranked</td><td>Free to view</td><td>Nominated by an AVCA-member coach; needs an outside honor</td></tr>
+<tr><td><b>JVA Watchlist</b></td><td>Watch list, not ranked</td><td>Free to view</td><td>Nominated by a JVA-member club director</td></tr>
+</tbody></table></div>
+<h2>Who runs each one</h2>
+<ul>
+<li><b>PrepDig:</b> part of Prep Network, which covers several sports. It uses regional scouts and also runs paid showcases. It says rankings can't be bought.</li>
+<li><b>PrepVolleyball.com:</b> owned by Advanced Sports Media. Its Top 150 is presented by IMG Academy, which also owns the recruiting service NCSA.</li>
+<li><b>VB Adrenaline:</b> run by Darren Tipton, a former coach who writes most of the evaluations. The site doesn't post how scores are set.</li>
+<li><b>VBallRecruiter:</b> run by Kara Hill, who also owns a paid recruiting service. Ratings combine its own research with a recruiting panel.</li>
+<li><b>AVCA:</b> the national coaches' association. Its lists cover freshmen through seniors.</li>
+<li><b>JVA:</b> a national association of clubs. It lists every eligible player that a member club nominates.</li>
+</ul>
+<h2>Why the same player lands in different spots</h2>
+<p>The sites measure different things. PrepDig says it ranks potential as a college prospect. PrepVolleyball says its Top 150 reflects skills now, not potential.</p>
+<h2>Dates to know</h2>
+<ul>
+<li><b>JVA Watchlist:</b> nominations run February 1–26, 2027, for players on 15U to 18U teams who graduate in 2027 through 2030. Your club director submits them, and only the club's top two teams at an age are eligible.</li>
+<li><b>AVCA lists:</b> in 2026, nominations opened in May and the lists came out in August. We haven't seen 2027 dates.</li>
+</ul>
+<h2>Your player's information</h2>
+<p>A player can appear on a ranking site without the family signing up. Lists often show full name, graduating class, height, position, school and club.</p>
+<ul>
+<li><b>PrepDig corrections:</b> info@prepdig.com. For privacy requests, privacy@prepnetwork.com.</li>
+<li><b>PrepVolleyball.com corrections:</b> rankings@prepvolleyball.com.</li>
+<li><b>VB Adrenaline:</b> claim the profile on the site to update it.</li>
+</ul>
+<h2>Refunds and renewals</h2>
+<ul>
+<li><b>PrepDig</b> renews until you cancel, and all purchases are final.</li>
+<li><b>PrepVolleyball.com</b> is prepaid and offers a full refund within 30 days.</li>
+<li><b>VB Adrenaline</b> says cancel anytime. We didn't find a refund policy.</li>
+</ul>
+<h2>Questions to ask before you pay</h2>
+<ul>
+<li>What does paying add that a free profile doesn't?</li>
+<li>Does it renew on its own, and how do I cancel?</li>
+<li>Who does the evaluating, and have they seen my player in person?</li>
+<li>Does the person rating players also sell recruiting services?</li>
+<li>Is a paid event attached?</li>
+</ul>
+<p class="source">Platform details checked Dec 7, 2026; prices and policies change. Sources: <a href="https://prepdig.com/how-we-rank/" target="_blank" rel="noopener">PrepDig</a>, <a href="https://prepvolleyball.com/subscribe" target="_blank" rel="noopener">PrepVolleyball.com</a>, <a href="https://www.vbadrenaline.com/members/pricing" target="_blank" rel="noopener">VB Adrenaline</a>, <a href="https://vballrecruiter.com/about/" target="_blank" rel="noopener">VBallRecruiter</a>, <a href="https://avca.org/news-events/recruitment-events/phenom-program-watch-list-college-prep-program/phenom-all-america-watch-list" target="_blank" rel="noopener">AVCA</a>, <a href="https://jvavolleyball.org/awards/jva-watch-list/" target="_blank" rel="noopener">JVA</a>, <a href="https://nfhs.org/web-stories/high-school-athletics-participation-survey" target="_blank" rel="noopener">NFHS</a> and <a href="https://www.ncaa.org/about/resources/research/estimated-probability-competing-college-sports" target="_blank" rel="noopener">NCAA</a>. Run one of these platforms? Send corrections to hello@volleyballsherpa.com.</p>` },
+  { slug: 'gear-series', cat: 'gear', tag: 't-gear', tagName: 'Gear series', date: 'Dec 27, 2026', read: '2 min',
+    title: "The gear series: what's in our bag",
+    dek: "One bag, unpacked a piece at a time: what we carry to tournaments and why. Not sponsored.",
+    body: `
+<p>After nearly a decade of club weekends, this is what we carry as parents. Nobody pays us to mention any of it, and we don't earn anything if you buy it. It's what works for our family.</p>
+<h2>Drop 1: the bags</h2>
+<p><b>Portland Gear Cascade Backpack and Cascade Companion.</b> We live in Oregon and travel for tournaments in winter and early spring, so weatherproof matters.</p>
+<ul>
+<li><b>The backpack</b> holds chargers, the phone we film on, water bottles, snacks, a laptop and our ER kit.</li>
+<li><b>The Companion</b> is our recovery and flight bag, with our Hyperice devices, snacks and a laptop.</li>
+</ul>
+<h2>Drop 2: the pill case</h2>
+<p><b>AMOOS seven-slot travel pill case.</b> We used to toss everything in a zip bag. Now we fill each clear section from the bottle, cut the label off the box and tuck it in. The name and strength stay with the pills all weekend, and we can see what's running low.</p>
+<h2>Drop 3: the volleyball ER kit</h2>
+<p>A regular first aid kit covers about half of what goes wrong on a tournament day. The rest is a jammed finger, a lost hair tie or a nervous stomach before an 8 a.m. match. So we built our own, and it fits in a Portland Gear Cascade 5L.</p>
+<ul>
+<li><b>Tape and support:</b> ankle brace, pre-cut K-tape, finger tape, finger splints, ACE wrap, Biofreeze, Salonpas and scissors that meet TSA carry-on rules</li>
+<li><b>Cuts and bleeds:</b> bandages, Nampons for nosebleeds, tweezers, latex gloves, hand sanitizer</li>
+<li><b>Period supplies:</b> pads and tampons</li>
+<li><b>Stuff nobody remembers:</b> hair ties, deodorant, nail clipper and file</li>
+<li><b>Long days:</b> energy chews, ginger chews (for a mild upset stomach), mints, MiraLAX (just in case) and the pill case</li>
+</ul>
+<p>This isn't medical advice. Ask your athlete's doctor or trainer what's right for them, and check with a teammate's parent before sharing anything from the kit, including latex gloves.</p>
+<h2>Also in the bag</h2>
+<ul>
+<li><b>Loop earplugs.</b> Tournament halls are loud, and we don't go without them.</li>
+<li><b>A sturdy tripod.</b> People will bump it. Our full filming setup is the next drop.</li>
+</ul>
+<p>Packing for your player? Here's <a href="#bag-checklist">the tournament bag checklist</a>.</p>
+<p class="source">From our seasons: this is our own experience, not a review or a ranking. New drops land first on @vbsherpa.</p>` },
   { slug: 'fees-15s', cat: 'clubs', tag: 't-clubs', tagName: 'Clubs', date: 'Nov 9, 2026', read: '4 min',
     title: '15s top-team fees, side by side',
     dek: 'What four Oregon clubs list for their top 15s team in 2026–27, and what each price leaves out.',
@@ -547,7 +694,8 @@ document.querySelectorAll('.filters button').forEach(b => b.addEventListener('cl
 }));
 
 function route() {
-  const slug = location.hash.slice(1);
+  const hash = location.hash.slice(1);
+  const slug = hash === 'blog' ? 'guides' : hash; // old #blog links still work
   const post = ALL.find(p => p.slug === slug);
   document.getElementById('home').hidden = !!post;
   document.getElementById('article').hidden = !post;
