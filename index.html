@@ -6,7 +6,7 @@
 <title>Volleyball Sherpa · Your guide to club volleyball</title>
 <meta name="description" content="Your guide to club volleyball: fees, tournaments, venues, gear and food, sourced and dated. Compare 2026–27 Oregon club fees by age.">
 <link rel="canonical" href="https://volleyballsherpa.com/">
-<meta name="theme-color" content="#141B34">
+<meta name="theme-color" content="#3A0F2E">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -22,7 +22,7 @@
 <meta name="twitter:image" content="https://volleyballsherpa.com/og-image.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;family=Instrument+Serif:ital@1&amp;display=swap">
 <style>
 :root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 body{margin:0;font-size:14px;-webkit-font-smoothing:antialiased}
@@ -32,32 +32,25 @@ img{max-width:100%}
 <style>
 /* Layout: one calm column, wide hero headline, cards only where content is a separate object (posts) */
 :root {
-  --bg: #FFFFFF; --bg-soft: #F4F5F8; --fg: #141B34; --muted: #4E556E; --line: #E2E4EB;
-  --accent: #FF6B2C; --accent-ink: #C2410C;
-  --sky: #2FB8EE; --volt: #C4F135; --sunny: #FFC531; --berry: #FF4F8B; --tag-ink: #141B34;
-  --display: 'Manrope', 'Inter', system-ui, sans-serif;
+  --bg: #FFF7F4; --bg-soft: #FFD6E0; --fg: #3A0F2E; --muted: #6B4A5E; --line: #F0CDD7;
+  --accent: #FF6F91; --accent-ink: #3A0F2E; --tag-ink: #3A0F2E; color-scheme: light;
+  --display: 'Inter', system-ui, sans-serif;
   --body: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
 }
-@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
-  --bg: #0F1428; --bg-soft: #171D35; --fg: #F2F3F7; --muted: #B3B8CB; --line: #2A3150;
-  --accent: #FF7A40; --accent-ink: #FF9A6B; color-scheme: dark } }
-:root[data-theme="dark"] {
-  --bg: #0F1428; --bg-soft: #171D35; --fg: #F2F3F7; --muted: #B3B8CB; --line: #2A3150;
-  --accent: #FF7A40; --accent-ink: #FF9A6B; color-scheme: dark }
 
 * { box-sizing: border-box }
 body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 16px; line-height: 1.6; }
 a { color: inherit }
 a:focus-visible, button:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 4px }
 .wrap { max-width: 1120px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
-.dot { color: var(--accent) }
+.dot { display: inline-block; width: .17em; height: .17em; margin-left: .05em; background: var(--accent); font-size: inherit; color: transparent; overflow: hidden; line-height: 0; vertical-align: baseline }
 .label { font-size: 12px; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; color: var(--muted) }
-h1, h2, h3 { font-family: var(--display); font-weight: 800; letter-spacing: -0.03em; line-height: 1.05; margin: 0; text-wrap: balance }
+h1, h2, h3 { font-family: var(--display); font-weight: 900; letter-spacing: -0.035em; line-height: 1.02; margin: 0; text-wrap: balance }
 
 /* header */
-.region-bar { background: var(--fg); color: var(--bg); font-size: 14px; font-weight: 500; text-align: center; padding: 8px 16px }
-.region-bar b { color: var(--accent) }
-.region-bar a { color: var(--bg); font-weight: 600 }
+.region-bar { background: var(--accent); color: var(--fg); font-size: 14px; font-weight: 500; text-align: center; padding: 8px 16px }
+.region-bar b { font-weight: 800 }
+.region-bar a { color: var(--fg); font-weight: 600 }
 .top { border-bottom: 1px solid var(--line); background: var(--bg); position: sticky; top: env(safe-area-inset-top, 0px); z-index: 5 }
 body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 10; background: var(--bg) }
 .top .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-block: 14px; flex-wrap: wrap }
@@ -79,6 +72,14 @@ body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-a
 .fact p { margin: 0; color: var(--muted); font-size: 15px }
 .fact a { font-weight: 600; color: var(--fg) }
 
+/* brand hero */
+.hero { background: var(--fg); color: var(--bg) }
+.hero .label, .hero p.lede { color: #FFD6E0 }
+.hero em { font: italic 400 1.35em/1 'Instrument Serif', serif; color: var(--accent) }
+.hero .btn { border-color: var(--bg) } .hero .btn.primary { background: var(--accent); border-color: var(--accent); color: var(--fg) }
+.hero .fact { background: var(--accent); color: var(--fg) } .hero .fact .label, .hero .fact p { color: var(--fg) }
+#cover { background: var(--bg-soft) }
+
 /* sections */
 section.band { border-top: 1px solid var(--line) }
 section.band > .wrap { padding-block: 64px }
@@ -89,15 +90,15 @@ section.band > .wrap { padding-block: 64px }
 .pillar h3 { font-size: 22px; letter-spacing: -0.02em }
 .pillar p { margin: 0; color: var(--muted); font-size: 15px }
 .tag { align-self: flex-start; font-size: 11px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--tag-ink); padding: 4px 10px; border-radius: 999px }
-.t-clubs { background: var(--accent) } .t-tourney { background: var(--sky) } .t-gear { background: var(--volt) }
-.t-food { background: var(--sunny) } .t-recruit { background: var(--berry) } .t-travel { background: #D9DCE6 }
+.t-clubs, .t-recruit { background: var(--accent) } .t-tourney, .t-travel { background: var(--fg); color: var(--bg) }
+.t-gear, .t-food { background: #FFF; color: var(--fg); box-shadow: inset 0 0 0 1.5px var(--fg) }
 
 /* blog */
 .filters { display: flex; gap: 8px; flex-wrap: wrap }
 .filters button { font: inherit; font-size: 14px; font-weight: 600; padding: 8px 14px; min-height: 40px; border-radius: 999px; border: 1.5px solid var(--line); background: transparent; color: var(--fg); cursor: pointer }
 .filters button[aria-pressed="true"] { background: var(--fg); color: var(--bg); border-color: var(--fg) }
 .posts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px }
-.post { border: 1px solid var(--line); border-radius: 16px; padding: 24px; display: flex; flex-direction: column; gap: 12px; text-decoration: none; min-width: 0; background: var(--bg) }
+.post { border: 1px solid var(--line); border-radius: 16px; padding: 24px; display: flex; flex-direction: column; gap: 12px; text-decoration: none; min-width: 0; background: #FFF }
 .post:hover { border-color: var(--fg) }
 .post h3 { font-size: 24px; letter-spacing: -0.02em }
 .post p { margin: 0; color: var(--muted); font-size: 15px }
@@ -144,7 +145,7 @@ td.num { text-align: right; font-weight: 700; white-space: nowrap }
 .guide { background: var(--fg); color: var(--bg); border-radius: 20px; padding: 40px; display: flex; justify-content: space-between; align-items: center; gap: 24px; flex-wrap: wrap }
 .guide h2 { font-size: clamp(28px, 4vw, 40px) }
 .guide p { margin: 8px 0 0; opacity: .85; max-width: 46ch }
-.guide .pill { font-weight: 700; padding: 12px 20px; border-radius: 999px; background: var(--accent); color: #141B34 }
+.guide .pill { font-weight: 700; padding: 12px 20px; border-radius: 999px; background: var(--accent); color: #3A0F2E }
 
 footer { border-top: 1px solid var(--line) }
 footer .wrap { padding-block: 32px; display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; color: var(--muted); font-size: 14px }
@@ -164,20 +165,16 @@ footer .wrap { padding-block: 32px; display: flex; justify-content: space-betwee
 </style>
 </head>
 <body>
-<div class="region-bar"><b>Now covering Oregon</b> · 2026–27 club fees for Oregon clubs, side by side. <a href="#fees">Compare fees →</a></div>
-<header class="top">
-  <div class="wrap">
-    <a class="brand" href="#" aria-label="Volleyball Sherpa home"><svg class="logo" viewBox="-16.30 -499.33 1636.00 612.69" role="img" aria-label="Volleyball Sherpa" style="height:46px;width:auto"></svg></a>
-    <nav class="nav" aria-label="Main">
-      <a href="/schedules/2027/">2027 schedules</a>
-      <a href="#fees">Compare fees</a>
-      <a href="#blog">Blog</a>
-      <a class="hide-sm" href="#cover">What we cover</a>
-      <a class="hide-sm" href="#how">How we work</a>
-      <span class="handle">@vbsherpa</span>
-    </nav>
-  </div>
-</header>
+<div class="region-bar"><b>CEVA Power League 2027.</b> Every date, gym and court in one place. <a href="/power-league/">Find your team →</a></div>
+<style>
+.vsh{background:#FFF7F4;color:#3A0F2E;border-bottom:3px solid #FF6F91;font:600 15px/1.3 Inter,system-ui,sans-serif}
+.vsh div{max-width:1120px;margin:auto;padding:10px 16px;display:flex;align-items:center;justify-content:space-between;gap:4px 20px;flex-wrap:wrap}
+.vsh div>a{flex:none}.vsh img{max-width:none;display:block;width:72px;height:72px}.vsh nav{display:flex;flex-wrap:wrap;gap:0 20px}
+.vsh nav a{display:inline-flex;align-items:center;min-height:40px;color:#3A0F2E;text-decoration:none}
+.vsh nav a:hover,.vsh nav a[aria-current]{text-decoration:underline;text-decoration-color:#FF6F91;text-decoration-thickness:3px;text-underline-offset:6px}
+@media(max-width:560px){.vsh div{flex-wrap:nowrap;gap:14px}.vsh nav{gap:0 14px;font-size:14px}.vsh nav a{min-height:34px}}
+</style>
+<header class="vsh"><div><a href="/" aria-label="Volleyball Sherpa home"><img src="/badge.png" width="72" height="72" alt="Volleyball Sherpa"></a><nav aria-label="Main"><a href="/power-league/">Power League</a><a href="/schedules/2027/">2027 schedules</a><a href="/#fees">Compare fees</a><a href="/#blog">Blog</a><a href="/#how">How we work</a></nav></div></header>
 
 <main id="home">
   <section class="hero">
@@ -185,7 +182,7 @@ footer .wrap { padding-block: 32px; display: flex; justify-content: space-betwee
       <div>
         <div class="label">Oregon edition · a Club Sports Sherpa guide</div>
         <h1>Your guide to club volleyball<span class="dot">.</span></h1>
-        <p class="lede">We're starting in Oregon. Club fees, tournaments, venues, gear and food, gathered in one place and checked. We carry the info. You make the call.</p>
+        <p class="lede">We're starting in Oregon. Club fees, tournaments, venues, gear and food, gathered in one place and checked. We carry the info. <em>You</em> make the call.</p>
         <div class="ctas">
           <a class="btn primary" href="#fees">Compare Oregon club fees</a>
           <a class="btn" href="#blog">Read the blog</a>
@@ -220,7 +217,7 @@ footer .wrap { padding-block: 32px; display: flex; justify-content: space-betwee
         <h2>Compare Oregon club fees by age<span class="dot">.</span></h2>
         <div class="label">2026–27 · 1s teams · Oregon (CEVA region)</div>
       </div>
-      <p style="margin:0 0 20px;color:var(--muted);max-width:70ch">We cover Oregon, which plays in USA Volleyball's Columbia Empire region (CEVA). That region also includes a few southwest Washin[gton] clubs. We list the fees we could verify publicly and note when a club didn't post them.</p>
+      <p style="margin:0 0 20px;color:var(--muted);max-width:70ch">We cover Oregon, which plays in USA Volleyball's Columbia Empire region (CEVA). That region also includes a few southwest Washington clubs. We list the fees we could verify publicly and note when a club didn't post them.</p>
       <div class="age-tabs" role="tablist" aria-label="Age group">
         <button type="button" role="tab" id="age-14" data-age="14" aria-selected="false">14s</button>
         <button type="button" role="tab" id="age-15" data-age="15" aria-selected="true">15s</button>
@@ -302,7 +299,7 @@ footer .wrap { padding-block: 32px; display: flex; justify-content: space-betwee
 
 <footer>
   <div class="wrap">
-    <div style="display:flex;align-items:center;gap:14px;flex-wrap:wrap"><span style="color:var(--fg)"><svg class="logo" viewBox="-16.30 -499.33 1636.00 612.69" role="img" aria-label="Volleyball Sherpa" style="height:24px;width:auto"></svg></span><span>Volleyball Sherpa</span></div>
+    <div style="display:flex;align-items:center;gap:14px;flex-wrap:wrap"><img src="/badge.png" width="72" height="72" alt=""><span>Volleyball Sherpa</span></div>
     <div><a href="#about">About</a> · <a href="#standards">Editorial standards</a> · <a href="#disclosure">Disclosures</a> · @vbsherpa · Corrections and tips: <a href="mailto:hello@volleyballsherpa.com">hello@volleyballsherpa.com</a></div>
   </div>
 </footer>
